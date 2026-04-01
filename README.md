@@ -1,4 +1,4 @@
-# Terminal Chat (RAG PDF Search)
+# PDF Pilot
 
 A lightweight end-to-end retrieval-augmented generation (RAG) Python app that:
 - ingests PDF documents into PostgreSQL using pgvector
